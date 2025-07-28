@@ -7,6 +7,6 @@
 - ⚡ Fun fact: ...
 
 <!---
-karthik020903/karthik020903 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+karthik_02/karthik_02 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
