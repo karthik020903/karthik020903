@@ -1,257 +1,194 @@
-# 👋 Hi, I'm Karthik!
+# Karthik Thammanaveni
 
-### 🚀 AI/ML Enthusiast | Generative AI Developer | Backend AI Engineering
+### AI/ML Engineering | Generative AI | Agentic AI | Backend Development
 
-🎓 **B.Tech Graduate (2026)** in Computer Science & Engineering (Data Science)  
-💼 **Backend AI Engineering Intern at FlyRank AI**  
-📍 **Hyderabad, Telangana, India**  
-🎯 **Interested in AI/ML Engineering, Generative AI, Agentic AI & Backend Development**
+B.Tech graduate in Computer Science and Engineering (Data Science) with
+hands-on experience developing AI-powered applications, multi-agent systems,
+LLM-based solutions, and Python backend APIs.
 
----
+Currently working as a **Backend AI Engineering Intern at FlyRank AI**,
+with a focus on strengthening practical software engineering and
+AI application development skills.
 
-## 👨‍💻 About Me
+My interests include **Generative AI, Large Language Models (LLMs),
+Retrieval-Augmented Generation (RAG), Agentic AI, and Backend Engineering**.
 
-I'm a Computer Science graduate passionate about developing intelligent,
-real-world applications using **Python, Generative AI, Large Language Models
-(LLMs), Retrieval-Augmented Generation (RAG), and AI Agents**.
+**Location:** Hyderabad, India  
+**Education:** B.Tech, Computer Science and Engineering (Data Science), 2026  
+**Career Interests:** AI/ML Engineer | Generative AI Engineer | Backend AI Engineer
 
-I enjoy building end-to-end AI systems, from integrating data sources
-and developing backend APIs to orchestrating autonomous agents,
-implementing memory, and deploying applications with Docker.
-
-- 🔭 Recently developed an **Autonomous Financial Research Agent** using LangGraph and Gemini.
-- 🤖 Interested in **Agentic AI, Multi-Agent Systems, LLMs, and RAG**.
-- 💼 Gaining hands-on backend engineering experience at **FlyRank AI**.
-- 🧠 Improving my **Python, SQL, DSA, and problem-solving skills**.
-- 🛠️ Exploring AI application architecture, evaluation, and reliability.
-- 🤝 Open to collaborating on **AI, Machine Learning, Python, and open-source projects**.
-- 🎯 Seeking opportunities in **AI/ML, Generative AI, and Backend AI Engineering**.
+[LinkedIn](https://www.linkedin.com/in/thammanavenikarthik/) |
+[GitHub](https://github.com/karthik020903) |
+[LeetCode](https://leetcode.com/u/Karthikyadav_02/) |
+[Email](mailto:thammanavenikarthik@gmail.com)
 
 ---
 
-## 🛠️ Tech Stack
+## Technical Skills
 
-### 💻 Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-
-### 🤖 AI, Machine Learning & Generative AI
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-111111?style=for-the-badge)
-![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
-
-**Concepts & Technologies:**
-- Machine Learning
-- Generative AI
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Prompt Engineering
-- AI Agents & Multi-Agent Systems
-- Vector Databases
-- Semantic Search
-- Groq API
-
-### ⚙️ Backend Development
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-
-- REST API Development
-- API Integration
-- Request & Response Validation
-- Backend Application Development
-- Error Handling
-
-### 📊 Data Analytics & Visualization
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-- Seaborn
-- Tableau
-- Microsoft Excel
-- Exploratory Data Analysis (EDA)
-- Data Cleaning & Visualization
-
-### 🗄️ Databases & Memory
-
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-6C47FF?style=for-the-badge)
-
-- SQL Databases
-- Vector Databases
-- Semantic Memory
-- Workflow Checkpointing
-
-### 🧰 Developer Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-- Jupyter Notebook
-- Windows PowerShell
-- WSL2
+| Category | Technologies |
+|----------|-------------|
+| Programming | Python, SQL, C |
+| Generative AI | LLMs, RAG, Prompt Engineering, AI Agents |
+| AI Frameworks | LangGraph, LangChain, Google Gemini, Groq |
+| Machine Learning | Scikit-learn, Pandas, NumPy |
+| Backend Development | FastAPI, Flask, REST APIs, Node.js, Express.js |
+| Databases & Memory | SQLite, ChromaDB, Vector Databases |
+| Data Analytics | Pandas, Matplotlib, Seaborn, Power BI, Tableau, Excel |
+| Development Tools | Git, GitHub, Docker, VS Code, Jupyter Notebook |
+| Application Development | Streamlit, React |
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🏦 1. Autonomous Financial Research Agent
+### 1. Autonomous Financial Research Agent
 
-**Tech Stack:** Python | LangGraph | Google Gemini | SEC EDGAR |
-Yahoo Finance | Streamlit | SQLite | ChromaDB | Docker
+**Python | LangGraph | Google Gemini | SEC EDGAR | Yahoo Finance | Streamlit | Docker**
 
-Developed a multi-agent financial research application that
-integrates financial statements, SEC regulatory filings, and
+Developed an autonomous multi-agent financial research application
+that combines financial statements, SEC regulatory filings, and
 market news to generate structured AI-powered research reports.
 
-**Key Features:**
+**Key Contributions**
+- Designed multi-agent research workflows using LangGraph.
+- Integrated Yahoo Finance and SEC EDGAR financial data.
+- Implemented cross-source financial verification and conflict detection.
+- Developed evidence tracking and source provenance mechanisms.
+- Integrated Gemini for financial research report synthesis.
+- Implemented persistent research memory using SQLite and ChromaDB.
+- Added workflow checkpointing and recovery capabilities.
+- Built an interactive Streamlit dashboard with report downloads.
+- Containerized the application using Docker.
+- Implemented automated evaluation and reliability tests.
 
-- 🤖 Multi-agent orchestration using LangGraph
-- 📊 Financial research using Yahoo Finance and SEC EDGAR
-- 🔍 Cross-source financial verification and conflict detection
-- 📑 SEC filing analysis and evidence tracking
-- 🧠 Gemini-powered research report synthesis
-- 💾 Persistent memory using SQLite and ChromaDB
-- 🔄 Workflow checkpointing and recovery
-- 📈 Interactive Streamlit dashboard
-- 🐳 Docker containerization
-- ✅ Automated evaluation and reliability testing
+**Repository:** [Autonomous Financial Research Agent](https://github.com/karthik020903/autonomous-financial-research-agent)
 
-**Status:** Developed and tested portfolio prototype.
-
-🔗 **[View GitHub Repository](https://github.com/karthik020903/autonomous-financial-research-agent)**
+**Status:** Developed portfolio prototype, tested locally using Docker.
 
 ---
 
-### 📝 2. ExamGen AI | Intelligent Question Paper Generator
+### 2. ExamGen AI: Intelligent Question Paper Generator
 
-**Tech Stack:** React | Node.js | Express.js | Groq API | LLMs | RAG
+**React | Node.js | Express.js | Groq API | LLMs | RAG**
 
-Developed an AI-powered question paper generation application
+Developed an AI-powered application for generating question papers
 using Large Language Models and Retrieval-Augmented Generation.
 
-**Key Features:**
-
-- Automated question paper generation
-- Retrieval-Augmented Generation
-- Groq-powered LLM integration
-- Document processing and OCR
-- User authentication and OTP verification
-- Interactive React frontend
-- Express.js backend
+**Key Contributions**
+- Integrated LLM-based question paper generation.
+- Implemented document processing and OCR functionality.
+- Developed backend APIs using Node.js and Express.js.
+- Integrated Groq for LLM inference.
+- Worked on authentication and OTP verification.
+- Built an interactive frontend using React.
 
 ---
 
-### 🤖 3. GenAI Data Analytics Assistant
+### 3. FastAPI CRUD API
 
-**Tech Stack:** Python | Streamlit | Pandas | Generative AI
-
-Developed an AI-assisted data analytics application designed
-to support dataset exploration and analytical workflows.
-
-**Key Features:**
-
-- Dataset loading and processing
-- Exploratory data analysis
-- AI-assisted analytical workflows
-- Interactive Streamlit interface
-
----
-
-### 📊 4. Airline Performance Dashboard
-
-**Tech Stack:** Power BI | Data Analytics | Data Visualization
-
-Created a dashboard project focused on analyzing and
-visualizing airline performance information.
-
-**Key Features:**
-
-- Data cleaning and preparation
-- Exploratory data analysis
-- Interactive dashboards
-- Data visualization and insights
-
----
-
-### ⚡ 5. FastAPI CRUD API
-
-**Tech Stack:** Python | FastAPI | REST APIs
+**Python | FastAPI | REST APIs**
 
 Developed a backend API application implementing
 Create, Read, Update, and Delete operations.
 
-**Key Features:**
-
-- RESTful API endpoints
-- CRUD operations
-- Request and response validation
-- Backend API development
+**Key Contributions**
+- Implemented RESTful API endpoints.
+- Developed CRUD functionality.
+- Added request validation and structured API responses.
+- Practiced backend application design and debugging.
 
 ---
 
-## 💼 Professional Experience
+### 4. GenAI Data Analytics Assistant
 
-### Backend AI Engineering Intern | FlyRank AI
+**Python | Streamlit | Pandas | Generative AI**
 
-- Worked on Python backend engineering assignments.
+Built an AI-assisted data analytics application designed
+to support data exploration and analytical workflows.
+
+**Key Contributions**
+- Implemented dataset loading and processing.
+- Worked on exploratory data analysis.
+- Integrated AI-assisted analytical functionality.
+- Developed an interactive Streamlit interface.
+
+---
+
+### 5. Airline Performance Dashboard
+
+**Power BI | Data Analytics | Data Visualization**
+
+Developed a data visualization  performance information.
+
+**Key Contributions**
+- Performed data preparation and exploratory analysis.
+- Developed interactive visualizations.
+- Organized analytical information into dashboards.
+
+---
+
+## Professional Experience
+
+### Backend AI Engineering Intern
+**FlyRank AI**
+
+- Worked on Python backend development assignments.
 - Developed REST API functionality using FastAPI.
 - Practiced API design, request validation, and error handling.
-- Strengthened practical backend development and debugging ta Structures & Algorithms
-- LangGraph and Agentic AI Architectures
+- Strengthened practical backend engineering and debugging skills.
+
+---
+
+## Education
+
+**Bachelor of Technology in Computer Science and Engineering (Data Science)**
+
+Marri Laxman Reddy Institute of Technology and Management  
+Hyderabad, Telangana, India
+
+**2022 – 2026**
+
+---
+
+## Current Focus
+
+- Building practical Generative AI and Agentic AI applications.
+- Developing reliable multi-agent systems using LangGraph.
+- Improving LLM integration, RAG, and evaluation techniques.
+- Strengthening Python, SQL, and Data Structures & Algorithms.
+- Expanding backend engineering and API development skills.
+- Exploring containerization and application deployment.
+
+---
+
+## Professional Interests
+
+I am interested in entry-level opportunities involving:
+
+- AI/ML Engineering
+- Generative AI Engineering
 - LLM Application Development
-- Retrieval-Augmented Generation
-- Backend System Design
-- AI Application Testing and Evaluation
-- Docker and Deployment Practices
+- Agentic AI and Multi-Agent Systems
+- Python Backend Engineering
+- AI-Powered Application Development
+
+I am also open to collaborating on meaningful open-source
+projects involving artificial intelligence and backend technologies.
 
 ---
 
-## 🎯 Career Goals
+## Connect With Me
 
-- Build reliable, real-world AI-powered applications.
-- Develop expertise in Generative AI and autonomous agents.
-- Strengthen backend engineering and problem-solving skills.
-- Contribute to meaningful open-source projects.
-- Grow as an AI/ML and Backend AI Engineer.
+**LinkedIn:** [thammanavenikarthik](https://www.linkedin.com/in/thammanavenikarthik/)
 
----
+**GitHub:** [karthik020903](https://github.com/karthik020903)
 
-## 📈 GitHub Stats
+**LeetCode:** [Karthikyadav_02](https://leetcode.com/u/Karthikyadav_02/)
 
-https://github-readme-stats.vercel.app/api?username=karthik020903&show_icons=true&theme=tokyonight
-
-https://github-readme-stats.vercel.app/api/top-langs/?username=karthik020903&layout=compact&theme=tokyonight
+**Email:** [thammanavenikarthik@gmail.com](mailto:thammanavenikarthik@gmail.com)
 
 ---
 
-## 🤝 Connect With Me
-
-https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://www.linkedin.com/in/thammanavenikarthik/)
-
-https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://github.com/karthik020903)
-
-https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://leetcode.com/u/Karthikyadav_02/)
-
-https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](mailto:thammanavenikarthik@gmail.com)
-
----
-
-### ⚡ Fun Fact
-
-I enjoy turning complex problems into practical solutions
-through **code, data, and artificial intelligence**.
-
-### ⭐ Keep Learning. Keep Building. Keep Growing.
+*Focused on building practical AI systems through continuous learning,
+experimentation, and engineering.*
